@@ -1,0 +1,6 @@
+projectKey=second-assesment
+serverUrl=http://localhost:9000
+serverVersion=26.11.0.134175
+dashboardUrl=http://localhost:9000/dashboard?id=second-assesment
+ceTaskId=c67cd6a9-3db0-4342-9faa-49fe7b430c37
+ceTaskUrl=http://localhost:9000/api/ce/task?id=c67cd6a9-3db0-4342-9faa-49fe7b430c37
